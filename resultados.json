@@ -233,8 +233,9 @@
       "7": { "golesUrreta": 1, "golesRival": 4 },
       "8": { "golesUrreta": 3, "golesRival": 0 },
       "9": { "golesUrreta": 7, "golesRival": 0 },
-      "10": { "golesUrreta": 0, "golesRival": 4 },
+      "10": { "golesUrreta": 0, "golesRival": 3 },
       "11": { "golesUrreta": 3, "golesRival": 0, "wo": true },
+      "12": { "golesUrreta": 1, "golesRival": 1 },
       "13": { "golesUrreta": 6, "golesRival": 0 }
     },
     "fechas": {
@@ -295,7 +296,8 @@
         { "local": "Av. Lezica", "visitante": "D. Uruguayo", "gl": 3, "gv": 0 },
         { "local": "Pablán", "visitante": "Isidro Fynn", "gl": 4, "gv": 0 },
         { "local": "Ombú Jrs.", "visitante": "San Francisco", "gl": 3, "gv": 0 },
-        { "local": "Malvín Alto", "visitante": "Bochas", "gl": 3, "gv": 0 }
+        { "local": "Malvín Alto", "visitante": "Bochas", "gl": 3, "gv": 0 },
+        { "local": "C. Corinto", "visitante": "Las Flores", "gl": 0, "gv": 5 }
       ],
       "7": [
         { "local": "Urreta", "visitante": "Av. Lezica", "gl": 1, "gv": 4 },
@@ -304,29 +306,63 @@
         { "local": "D. Uruguayo", "visitante": "L. Washington", "gl": 0, "gv": 3 },
         { "local": "Isidro Fynn", "visitante": "Covicenova", "gl": 0, "gv": 3 },
         { "local": "San Francisco", "visitante": "Pablán", "gl": 0, "gv": 8 },
-        { "local": "3 de Abril", "visitante": "C. Corinto", "gl": 8, "gv": 0 }
+        { "local": "3 de Abril", "visitante": "C. Corinto", "gl": 8, "gv": 0 },
+        { "local": "Yegros", "visitante": "Ombú Jrs.", "gl": 0, "gv": 0 }
       ],
       "8": [
         { "local": "L. Washington", "visitante": "Urreta", "gl": 0, "gv": 3 },
-        { "local": "3 de Abril", "visitante": "Las Flores", "gl": 3, "gv": 1 },
+        { "local": "3 de Abril", "visitante": "Las Flores", "gl": 4, "gv": 1 },
         { "local": "C. Corinto", "visitante": "D. Uruguayo", "gl": 3, "gv": 0, "wo": true },
-        { "local": "Covicenova", "visitante": "San Francisco", "gl": 5, "gv": 0 }
+        { "local": "Covicenova", "visitante": "San Francisco", "gl": 5, "gv": 0 },
+        { "local": "Ombú Jrs.", "visitante": "Bochas", "gl": 3, "gv": 0 },
+        { "local": "Av. Lezica", "visitante": "Isidro Fynn", "gl": 3, "gv": 0 },
+        { "local": "Pablán", "visitante": "Yegros", "gl": 4, "gv": 0 },
+        { "local": "E. del Norte", "visitante": "Malvín Alto", "gl": 8, "gv": 0 }
       ],
       "9": [
         { "local": "Urreta", "visitante": "C. Corinto", "gl": 7, "gv": 0 },
-        { "local": "Las Flores", "visitante": "E. del Norte", "gl": 3, "gv": 2 },
-        { "local": "D. Uruguayo", "visitante": "3 de Abril", "gl": 0, "gv": 3, "wo": true }
+        { "local": "Las Flores", "visitante": "E. del Norte", "gl": 3, "gv": 1 },
+        { "local": "D. Uruguayo", "visitante": "3 de Abril", "gl": 0, "gv": 3, "wo": true },
+        { "local": "San Francisco", "visitante": "Av. Lezica", "gl": 0, "gv": 8 },
+        { "local": "Isidro Fynn", "visitante": "L. Washington", "gl": 0, "gv": 4 },
+        { "local": "Bochas", "visitante": "Pablán", "gl": 1, "gv": 2 },
+        { "local": "Yegros", "visitante": "Covicenova", "gl": 4, "gv": 4 },
+        { "local": "Malvín Alto", "visitante": "Ombú Jrs.", "gl": 0, "gv": 3 }
       ],
       "10": [
-        { "local": "3 de Abril", "visitante": "Urreta", "gl": 4, "gv": 0 },
+        { "local": "3 de Abril", "visitante": "Urreta", "gl": 3, "gv": 0 },
         { "local": "D. Uruguayo", "visitante": "Las Flores", "gl": 0, "gv": 3, "wo": true },
-        { "local": "C. Corinto", "visitante": "Isidro Fynn", "gl": 0, "gv": 2 }
+        { "local": "C. Corinto", "visitante": "Isidro Fynn", "gl": 0, "gv": 2 },
+        { "local": "L. Washington", "visitante": "San Francisco", "gl": 3, "gv": 0 },
+        { "local": "Av. Lezica", "visitante": "Yegros", "gl": 6, "gv": 1 },
+        { "local": "Covicenova", "visitante": "Bochas", "gl": 1, "gv": 1 },
+        { "local": "Pablán", "visitante": "Malvín Alto", "gl": 1, "gv": 1 },
+        { "local": "Ombú Jrs.", "visitante": "E. del Norte", "gl": 1, "gv": 4 }
       ],
       "11": [
-        { "local": "Urreta", "visitante": "D. Uruguayo", "gl": 3, "gv": 0, "wo": true }
+        { "local": "Urreta", "visitante": "D. Uruguayo", "gl": 3, "gv": 0, "wo": true },
+        { "local": "San Francisco", "visitante": "C. Corinto", "gl": 1, "gv": 2 },
+        { "local": "Yegros", "visitante": "L. Washington", "gl": 2, "gv": 0 },
+        { "local": "Bochas", "visitante": "Av. Lezica", "gl": 1, "gv": 1 },
+        { "local": "Isidro Fynn", "visitante": "3 de Abril", "gl": 0, "gv": 6 },
+        { "local": "E. del Norte", "visitante": "Pablán", "gl": 3, "gv": 1 },
+        { "local": "Malvín Alto", "visitante": "Covicenova", "gl": 0, "gv": 0 },
+        { "local": "Las Flores", "visitante": "Ombú Jrs.", "gl": 1, "gv": 0 }
+      ],
+      "12": [
+        { "local": "Urreta", "visitante": "Las Flores", "gl": 1, "gv": 1 },
+        { "local": "D. Uruguayo", "visitante": "Isidro Fynn", "gl": 0, "gv": 3, "wo": true },
+        { "local": "3 de Abril", "visitante": "San Francisco", "gl": 8, "gv": 0 },
+        { "local": "Av. Lezica", "visitante": "Malvín Alto", "gl": 7, "gv": 0 },
+        { "local": "Covicenova", "visitante": "E. del Norte", "gl": 0, "gv": 7 },
+        { "local": "Pablán", "visitante": "Ombú Jrs.", "gl": 0, "gv": 1 }
       ],
       "13": [
-        { "local": "Urreta", "visitante": "Isidro Fynn", "gl": 6, "gv": 0 }
+        { "local": "Urreta", "visitante": "Isidro Fynn", "gl": 6, "gv": 0 },
+        { "local": "Las Flores", "visitante": "Pablán", "gl": 3, "gv": 0 },
+        { "local": "E. del Norte", "visitante": "Av. Lezica", "gl": 0, "gv": 0 },
+        { "local": "Yegros", "visitante": "3 de Abril", "gl": 0, "gv": 2 },
+        { "local": "San Francisco", "visitante": "D. Uruguayo", "gl": 3, "gv": 0, "wo": true }
       ]
     },
     "quitas": { "3 de Abril": 1, "L. Washington": 1 },
