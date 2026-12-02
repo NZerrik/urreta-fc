@@ -236,7 +236,8 @@
       "10": { "golesUrreta": 0, "golesRival": 3 },
       "11": { "golesUrreta": 3, "golesRival": 0, "wo": true },
       "12": { "golesUrreta": 1, "golesRival": 1 },
-      "13": { "golesUrreta": 6, "golesRival": 0 }
+      "13": { "golesUrreta": 6, "golesRival": 0 },
+      "14": { "golesUrreta": 7, "golesRival": 0 }
     },
     "fechas": {
       "1": [
@@ -363,6 +364,16 @@
         { "local": "E. del Norte", "visitante": "Av. Lezica", "gl": 0, "gv": 0 },
         { "local": "Yegros", "visitante": "3 de Abril", "gl": 0, "gv": 2 },
         { "local": "San Francisco", "visitante": "D. Uruguayo", "gl": 3, "gv": 0, "wo": true }
+      ],
+      "14": [
+        { "local": "Urreta", "visitante": "San Francisco", "gl": 7, "gv": 0 },
+        { "local": "D. Uruguayo", "visitante": "Yegros", "gl": 0, "gv": 3, "wo": true },
+        { "local": "3 de Abril", "visitante": "Bochas", "gl": 3, "gv": 0 },
+        { "local": "Av. Lezica", "visitante": "Ombú Jrs.", "gl": 2, "gv": 0 },
+        { "local": "L. Washington", "visitante": "E. del Norte", "gl": 3, "gv": 2 },
+        { "local": "Isidro Fynn", "visitante": "Las Flores", "gl": 0, "gv": 7 },
+        { "local": "Covicenova", "visitante": "Pablán", "gl": 0, "gv": 1 },
+        { "local": "C. Corinto", "visitante": "Malvín Alto", "gl": 0, "gv": 0 }
       ]
     },
     "quitas": { "3 de Abril": 1, "L. Washington": 1 },
